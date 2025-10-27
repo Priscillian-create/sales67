@@ -1,0 +1,89 @@
+{
+  "name": "Pa Gerrys Mart POS System",
+  "short_name": "Pa Gerrys Mart",
+  "description": "Supermarket Point of Sale System for inventory management and sales tracking",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#2c3e50",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "finance", "productivity", "shopping"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj48cGF0aCBmaWxsPSIjMjNjM2U1MCIgZD0iTTE0OCAxMjBjMC0xNy43IDE0LjMtMzIgMzItMzJzMzIgMTQuMyAzMiAzMmMwIDguOC0zLjYgMTYuNy05LjQgMjIuNmwtMTIuMiAxMi4yYy0yLjgtMi44LTYuNi00LjQtMTAuNi00LjRzLTcuOCAxLjYtMTAuNiA0LjRsLTEyLjItMTIuMmMtNS44LTUuOC05LjQtMTMuOC05LjQtMjIuNiAwLTE3LjcgMTQuMy0zMiAzMi0zMnMzMiAxNC4zIDMyIDMyYzAgOC44LTMuNiAxNi43LTkuNCAyMi42bDQuNiA0LjZjNS44IDUuOCAxNS4yIDUuOCAyMXMtNS44IDE1LjItNS44IDIxbC00LjYgNC42YzUuOCA1LjggMTMuOCA5LjQgMjIuNiA5LjQgMTcuNyAwIDMyLTE0LjMgMzItMzJ6TTE0OCAxMjBjMC04LjgtNy4yLTE2LTE2LTE2cy0xNiA3LjItMTYgMTYgNy4yIDE2IDE2IDE2IDE2LTcuMiAxNi0xNnoiLz48L3N2Zz4=",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjMjNjM2U1MCIgZD0iTTQwMCAzMjBjMC00Ny40IDM4LjQtODUuNiA4NS42LTg1LjZzODUuNiAzOC4yIDg1LjYgODUuNmMwIDIzLjctOS43IDQ1LjItMjUuMyA2MC44bC0zMi41IDMyLjVjLTcuNS03LjUtMTcuNi0xMS43LTI4LjItMTEuN3MtMjAuNyA0LjItMjguMiAxMS43bC0zMi41IDMyLjVjLTE1LjYtMTUuNi0yNS4zLTM3LjEtMjUuMy02MC44IDAtNDcuNCAzOC40LTg1LjYgODUuNi04NS42czg1LjYgMzguMiA4NS42IDg1LjZjMCAyMy43LTkuNyA0NS4yLTI1LjMgNjAuOGwxMi4zIDEyLjNjMTUuNiAxNS42IDQwLjMgMTUuNiA1NS45IDBzMTUuNi00MC4zIDE1LjYtNTUuOWwtMTIuMy0xMi4zYzE1LjYtMTUuNiAyNS4zLTM3LjEgMjUuMy02MC44IDAtNDcuNCAzOC40LTg1LjYgODUuNi04NS42czg1LjYgMzguMiA4NS42IDg1LjZjMCAyMy43LTkuNyA0NS4yLTI1LjMgNjAuOHptMCAwYy0yMy43IDAtNDIuNy0xOS00Mi43LTQyLjdzMTktNDIuNyA0Mi43LTQyLjcgNDIuNyAxOSA0Mi43IDQyLjctMTkgNDIuNy00Mi43IDQyLjd6Ii8+PC9zdmc+",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDQgMTQ0Ij48cGF0aCBmaWxsPSIjMjNjM2U1MCIgZD0iTTExMiA5MGMwLTEzLjMgMTAuNy0yNCAyNC0yNHMyNCAxMC43IDI0IDI0YzAgNi43LTIuNyAxMi41LTcuMSAxNi45bC05LjEgOS4xYy0yLjEtMi4xLTQuOS0zLjMtNy45LTMuM3MtNS44IDEuMi03LjkgMy4zbC05LjEtOS4xYy00LjQtNC40LTcuMS0xMC4zLTcuMS0xNi45IDAtMTMuMyAxMC43LTI0IDI0LTI0czI0IDEwLjcgMjQgMjRjMCA2LjctMi43IDEyLjUtNy4xIDE2LjlsMy40IDMuNGM0LjQgNC40IDExLjQgNC40IDE1LjggMHM0LjQtMTEuNCAwLTE1LjhsLTMuNC0zLjRjNC40LTQuNCA3LjEtMTAuMyA3LjEtMTYuOSAwLTEzLjMgMTAuNy0yNCAyNC0yNHMyNCAxMC43IDI0IDI0YzAgNi43LTIuNyAxMi41LTcuMSAxNi45eiIvPjwvc3ZnPg==",
+      "sizes": "144x144",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjgwIDcyMCI+PHJlY3Qgd2lkdGg9IjEyODAiIGhlaWdodD0iNzIwIiBmaWxsPSIjZjVmN2ZhIi8+PHJlY3Qgd2lkdGg9IjI2MCIgaGVpZ2h0PSI3MjAiIGZpbGw9IiMyYzNlNTAiLz48dGV4dCB4PSIxMzAiIHk9IjUwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QYSBHZXJyeSBNYXJ0PC90ZXh0Pjx0ZXh0IHg9IjEzMCIgeT0iODAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzk1YTVhNiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3VwZXJtYXJrZXQgUE9TPC90ZXh0PjxyZWN0IHg9IjMwMCIgeT0iMTUwIiB3aWR0aD0iOTIwIiBoZWlnaHQ9IjUwMCIgZmlsbD0id2hpdGUiIHJ4PSI4Ii8+PHJlY3QgeD0iMzIwIiB5PSIxODAiIHdpZHRoPSI0MDAiIGhlaWdodD0iNDQwIiBmaWxsPSIjZjhmOWZhIiByeD0iOCIvPjxyZWN0IHg9Ijc0MCIgeT0iMTgwIiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjQ0MCIgZmlsbD0iI2Y4ZjlmYSIgcng9IjgiLz48dGV4dCB4PSI1MjAiIHk9IjIxMCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMmMzZTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Qb2ludCBvZiBTYWxlPC90ZXh0Pjx0ZXh0IHg9Ijk3MCIgeT0iMjEwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiMyYzNlNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkN1cnJlbnQgU2FsZTwvdGV4dD48L3N2Zz4=",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide",
+      "label": "Pa Gerrys Mart POS System - Main Interface"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Sale",
+      "short_name": "Sale",
+      "description": "Start a new sale transaction",
+      "url": "/?page=pos",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PHBhdGggZmlsbD0iIzI5ODBiOSIgZD0iTTQ4IDhDMjYuNCA4IDggMjYuNCA4IDQ4czE4LjQgNDAgNDAgNDAgNDAtMTguNCA0MC00MFM2OS42IDggNDggOHptMTYgNDJINzJ2OGgtNjh2LThoMTZ2LTh6bS0xNiAwdjhoLTh2LThoOHptLTE2IDB2OGgtOHYtOGg4em0tMTYgMHY4aC04di04aDh6Ii8+PC9zdmc+",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Inventory",
+      "short_name": "Stock",
+      "description": "Manage product inventory",
+      "url": "/?page=inventory",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PHBhdGggZmlsbD0iIzI3YWU2MCIgZD0iTTg0IDMySDEyVjhoNzJ2MjR6bTAgOEgxMnY0OGg3MlY0MHptLTggOEgyMHYzMmg1NlY0OHptLTggOEgyOHYxNmg0MFY1NnptLTggOEgzNnY4aDI0VjY0eiIvPjwvc3ZnPg==",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Reports",
+      "short_name": "Analytics",
+      "description": "View sales reports and analytics",
+      "url": "/?page=reports",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PHBhdGggZmlsbD0iIzM0OThkYiIgZD0iTTg0IDg0SDEyVjhoNzJ2NzZ6bS00LTQ4SDE2djQwaDY0VjM2em0tNCA4SDIwdjMyaDU2VjQ0em0tNCA4SDI0djI0aDQ4VjUyem0tNCA4SDMydjE2aDQwVjYweiIvPjwvc3ZnPg==",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}
